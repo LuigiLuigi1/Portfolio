@@ -3,18 +3,206 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Testing</title>
-
+    <meta name="description" content="Amazing developer portfolio example">
+    <title>Developer Portfolio</title>
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="favicon.png"/>
-    <!-- FontAwesome V5 -->
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <h1> <i class="test">Hello World</i></h1>
-    <i class="fa fa-star"></i>
+    <!-- Navigation -->
+    <div class="nav-wrapper">
+        <div class="menu-icon" onclick="toggleMenu()">
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+        </div>
+        <nav id="nav">
+            <ul>
+                <li><a href="#home" onclick="hideMenu()">Home</a></li>
+                <li><a href="#about" onclick="hideMenu()">About Me</a></li>
+                <li><a href="#projects" onclick="hideMenu()">Projects</a></li>
+                <li><a href="#contact" onclick="hideMenu()">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <!-- Home Section -->
+         <section id="home">
+            <div class="slideshow">
+                <img src="img/slideshow/steampunkforrest1.jpg" alt="Steampunk Forrest" class="slide active">
+                <img src="img/slideshow/steampunkforrest2.jpg" alt="Steampunk Forrest" class="slide" loading="lazy">
+                <img src="img/slideshow/steampunkforrest3.jpg" alt="Steampunk Forrest" class="slide" loading="lazy">
+                <img src="img/slideshow/steampunkforrest4.jpg" alt="Steampunk Forrest" class="slide" loading="lazy">
+                <img src="img/slideshow/steampunkforrest5.jpg" alt="Steampunk Forrest" class="slide" loading="lazy">
+            </div>
+            <div class="page-title">
+                <h1>Aaron's Portfolio</h1>
+            </div>
+            <div class="mouse"></div>
+         </section>
+         <!-- About Section -->
+          <section id="about">
+            <div class="about-container">
+                <div class="section-title">
+                    <h2>About Me</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="box1">
+                        <div class="text-box">
+                            <h3>Zero To Mastery</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime, vitae iure consectetur esse nostrum voluptate, culpa corporis est, architecto illo dignissimos! Consequuntur quisquam nostrum corrupti quo odio suscipit perspiciatis modi.</p>
+                        </div>
+                    </div>
+                    <div class="icon-box box2">
+                        <i class="fa-brands fa-connectdevelop"></i>
+                        <h3>Quality Code</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                    <div class="icon-box box3">
+                        <i class="fa-brands fa-css"></i>
+                        <h3>CSS Wizard</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                    <div class="icon-box box4">
+                        <i class="fa-brands fa-web-awesome"></i>
+                        <h3>Award Winning</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                    <div class="icon-box box5">
+                        <i class="fa-brands fa-superpowers"></i>
+                        <h3>Infinite Ideas</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                    <div class="box6">
+                        <div class="text-box">
+                            <h3>Zero To Mastery</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime, vitae iure consectetur esse nostrum voluptate, culpa corporis est, architecto illo dignissimos! Consequuntur quisquam nostrum corrupti quo odio suscipit perspiciatis modi.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Projects Section -->
+         <section id="projects">
+            <div class="projects-container">
+                <div class="section-title">
+                    <h2>Projects</h2>
+                </div>
+                <div class="projects-grid">
+
+                    <div class="grid-item">
+                        <div class="mockup">
+                            <a href="https://luigiluigi1.github.io/Broadcast-Graphics/" target="_blank">
+                                <img src="img/projects/broadcast.png" alt="Broadcast" loading="lazy">
+                            </a>
+                        </div>
+                        <div class="link-container">
+                            <a href="" class="live-link" target="_blank">Broadcast Graphics</a>
+                        </div>
+                    </div>
+
+                    <div class="grid-item">
+                        <div class="mockup">
+                            <a href="https://glistening-mochi-2a8092.netlify.app/" target="_blank">
+                                <img src="img/projects/React e-commerce.png" alt="React E-commerce" loading="lazy">
+                            </a>
+                        </div>
+                        <div class="link-container">
+                            <a href="" class="live-link" target="_blank">E-Commerce</a>
+                        </div>
+                    </div>
+
+                    <div class="grid-item">
+                        <div class="mockup">
+                            <a href="https://luigiluigi1.github.io/Spock-Rock_Game/" target="_blank">
+                                <img src="img/projects/spock.png" alt="Spock" loading="lazy">
+                            </a>
+                        </div>
+                        <div class="link-container">
+                            <a href="" class="live-link" target="_blank">Spock</a>
+                        </div>
+                    </div>
+
+                    <div class="grid-item">
+                        <div class="mockup">
+                            <a href="https://luigiluigi1.github.io/calculator/" target="_blank">
+                                <img src="img/projects/Aaron calculator.png" alt="Calculator" loading="lazy">
+                            </a>
+                        </div>
+                        <div class="link-container">
+                            <a href="" class="live-link" target="_blank">Calculator</a>
+                        </div>
+                    </div>
+
+                    <div class="grid-item">
+                        <div class="mockup">
+                            <a href="https://luigiluigi1.github.io/Gallery/" target="_blank">
+                                <img src="img/projects/gallery.png" alt="Gallery" loading="lazy">
+                            </a>
+                        </div>
+                        <div class="link-container">
+                            <a href="" class="live-link" target="_blank">Gallery</a>
+                        </div>
+                    </div>
+
+                    <div class="grid-item">
+                        <div class="mockup">
+                            <a href="https://luigiluigi1.github.io/CSS-Course/" target="_blank">
+                                <img src="img/projects/blog.png" alt="Blog" loading="lazy">
+                            </a>
+                        </div>
+                        <div class="link-container">
+                            <a href="" class="live-link" target="_blank">Blog</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+         </section>
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="contact-container">
+                <div class="section-title">
+                    <h2>Contact Me if interested!</h2>
+                </div>
+                <!-- Banner -->
+                <a href="mailto:Badbatman4@yahoo.com" class="banner-link">
+                    <div class="banner">
+                        <div class="banner-content" id="bannerContent"></div>
+                    </div>
+                 </a>
+            </div>
+            <!-- Footer -->
+            <footer>
+                <!-- Social Media -->
+                <div class="social-media-icons">
+                    <a href="https://twitter.com" target="_blank" title="Twitter (X)">
+                        <i class="fa-brands fa-x-twitter" title="Twitter (X)"></i>
+                    </a>
+                    <a href="https://facebook.com" target="_blank" title="Facebook">
+                        <i class="fa-brands fa-facebook" title="Facebook"></i>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" title="Instagram">
+                        <i class="fa-brands fa-instagram" title="Instagram"></i>
+                    </a>
+                    <a href="https://youtube.com" target="_blank" title="Youtube">
+                        <i class="fa-brands fa-youtube" title="Youtube"></i>
+                    </a>
+                    <a href="https://github.com/LuigiLuigi1" target="_blank" title="Github">
+                        <i class="fa-brands fa-github" title="Github"></i>
+                    </a>
+                    
+                </div>
+                <!-- Footer Text -->
+                <small>&copy; 2025 Aaron Portfolio. All rights reserved.</small>
+            </footer>
+        </section>
+    </main>
     <!-- script -->
-    <script> scr="script.js"</script>
+    <script src="https://kit.fontawesome.com/838601faaa.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
 </body>
 </html>
