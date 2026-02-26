@@ -264,7 +264,7 @@ nav.active {
 .projects-grid {
     display: grid;
     grid-gap: 20px;
-    margin: 0 10%;
+    margin: 0 20%;
 }
 
 /* Mobile View: 1 column */
@@ -293,34 +293,18 @@ nav.active {
     justify-content: center;
 }
 
-.link-container {
-    margin-top: 12px;
-}
-
     .grid-item img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
+        max-width: 300px;
         cursor: pointer;
     }
 
 .mockup {
-    width: 100%;
-    max-width: 420px;
-    aspect-ratio: 3 / 2;
-    display: flex;
     transition: transform 0.2s;
 
     &:hover {
         transform: scale(1.05);
     }
 }
-
-    .mockup a {
-        width: 100%;
-        height: 100%;
-        display: block;
-    }
 
 .github-link, .live-link {
     margin-top: 8px;
